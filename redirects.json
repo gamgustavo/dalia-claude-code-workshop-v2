@@ -1,0 +1,44 @@
+[
+  {
+    "source": "/",
+    "target": "/index.html",
+    "status": "200",
+    "condition": null
+  },
+  {
+    "source": "/<*>",
+    "target": "/index.html",
+    "status": "404",
+    "condition": null
+  },
+  {
+    "source": "/index",
+    "target": "/index.html",
+    "status": "301",
+    "condition": null
+  },
+  {
+    "source": "/home",
+    "target": "/index.html",
+    "status": "301",
+    "condition": null
+  },
+  {
+    "source": "/about",
+    "target": "/index.html#about",
+    "status": "301",
+    "condition": null
+  },
+  {
+    "source": "/services",
+    "target": "/index.html#services",
+    "status": "301",
+    "condition": null
+  },
+  {
+    "source": "/contact",
+    "target": "/index.html#contact",
+    "status": "301",
+    "condition": null
+  }
+]
