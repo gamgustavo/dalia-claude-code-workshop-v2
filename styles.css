@@ -5,8 +5,8 @@
 }
 
 :root {
-    --primary-color: #2563eb;
-    --primary-dark: #1e40af;
+    --primary-color: #10b981;
+    --primary-dark: #059669;
     --secondary-color: #64748b;
     --text-dark: #1e293b;
     --text-light: #64748b;
@@ -107,7 +107,7 @@ body {
 
 /* Hero Section */
 .hero {
-    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
     color: white;
     padding: 6rem 0;
     text-align: center;
